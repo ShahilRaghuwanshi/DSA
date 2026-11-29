@@ -6,7 +6,15 @@ public class InsertionSort {
 
 	public static void insertionSort(int[] arr) {
 		//Write your code here
-		
+		for(int i = 1; i < arr.length; i++) {
+			for(int j = i - 1; j >= 0; j--) {
+				if(isGreater(arr, j, j + 1)) {
+					swap(arr, j, j + 1);
+				}else {
+					break;
+				}
+			}
+		}
 	}
 	
 	//Used for swapping ith and jth element of array
@@ -18,7 +26,7 @@ public class InsertionSort {
 	}
 	
 	//return true if the element is smaller than jth element
-	public static boolean isSmaller(int[] arr, int i, int j) {
+	public static boolean isGreater(int[] arr, int i, int j) {
 		System.out.println("Comparing " + arr[i] + " and " + arr[j]);
 		if(arr[i] < arr[j]) {
 			return true;
