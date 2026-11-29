@@ -1,4 +1,4 @@
-package TimeAndSpace.BubbleSort;
+package TimeAndSpace;
 
 import java.util.Scanner;
 
