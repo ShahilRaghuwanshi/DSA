@@ -31,7 +31,7 @@ public class SelectionSort {
 	//return true if the element is smaller than jth element
 	public static boolean isSmaller(int[] arr, int i, int j) {
 		System.out.println("Comparing " + arr[i] + " and " + arr[j]);
-		if(arr[i] > arr[j]) {
+		if(arr[i] < arr[j]) {
 			return true;
 		}
 		else {
