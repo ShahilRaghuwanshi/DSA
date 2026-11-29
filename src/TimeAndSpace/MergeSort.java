@@ -5,7 +5,18 @@ import java.util.Scanner;
 public class MergeSort {
 
 	public static int[] mergeSort(int[] arr, int lo, int hi) {
-		return null;
+		//Write your code here
+		if(lo == hi) {
+			int[] ba = new int[1];
+			ba[0] = arr[lo];
+			return ba;
+		}
+		
+		int mid = (lo + hi) / 2;
+		int[] fsh = mergeSort(arr, lo, hi);
+		int[] ssh = mergeSort(arr, mid + 1, hi);
+		int[] fsa = mergeTwoSortedArrays(fsh, ssh);
+		return fsa;
 	}
 	
 	//used for merging two sorted arrays
