@@ -5,7 +5,24 @@ import java.util.Scanner;
 public class MergeTwoSortedArray {
 
 	public static int[] mergeTwoSortedArrays(int[] a, int[] b) {
-		return null;
+		//Write Your Code Here
+		int res[] = new int[a.length + b.length];
+		int i = 0;
+		int j = 0;
+		int k = 0;
+		
+		while(i < a.length && j < b.length) {
+			if(a[i] < b[j]) {
+				res[k] = a[i];
+				i++;
+			}
+			else {
+				res[k] = b[j];
+			}
+			k++;
+		}
+		
+		return res;
 	}
 	
 	public static void print(int[] arr) {
