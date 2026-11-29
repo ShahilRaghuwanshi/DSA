@@ -15,10 +15,24 @@ public class MergeTwoSortedArray {
 			if(a[i] < b[j]) {
 				res[k] = a[i];
 				i++;
+				k++;
 			}
 			else {
 				res[k] = b[j];
+				j++;
+				k++;
 			}
+		}
+		
+		while(i < a.length) {
+			res[k] = a[i];
+			i++;
+			k++;
+		}
+		
+		while(j < b.length) {
+			res[k] = b[j];
+			j++;
 			k++;
 		}
 		
