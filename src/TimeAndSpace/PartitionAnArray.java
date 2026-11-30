@@ -4,9 +4,11 @@ import java.util.Scanner;
 
 public class PartitionAnArray {
 
-	public static int[] partition(int[] arr, int pivot) {
+	public static void partition(int[] arr, int pivot) {
 		//Write Your Code Here
-		
+		// i to end ->		unknown elements
+		// j to i - 1 ->	> pivot
+		// 0 to j - 1 ->	<= pivot
 	}
 	
 	public static void swap(int[] arr, int i, int j) {
@@ -29,9 +31,15 @@ public class PartitionAnArray {
 		int[] arr = new int[n];
 		
 		System.out.println("Enter Array Elements: ");
-		for()
+		for(int i = 0; i < arr.length; i++) {
+			arr[i] = sc.nextInt();
+		}
 		
 		System.out.println("Enter Pivot: ");
+		int pivot = sc.nextInt();
+		
+		partition(arr, pivot);
+		print(arr);
 		
 	}
 }
