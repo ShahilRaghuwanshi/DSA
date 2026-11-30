@@ -9,6 +9,19 @@ public class PartitionAnArray {
 		// i to end ->		unknown elements
 		// j to i - 1 ->	> pivot
 		// 0 to j - 1 ->	<= pivot
+		
+		int i = 0;
+		int j = 0;
+		
+		while(i < arr.length) {
+			if(arr[i] > pivot) {
+				i++;
+			} else {
+				swap(arr, i, j);
+				i++;
+				j++;
+			}
+		}
 	}
 	
 	public static void swap(int[] arr, int i, int j) {
@@ -20,7 +33,7 @@ public class PartitionAnArray {
 	
 	public static void print(int[] arr) {
 		for(int i = 0; i < arr.length; i++) {
-			System.out.println(arr[i] + " ");
+			System.out.print(arr[i] + " ");
 		}
 	}
 	
