@@ -7,7 +7,14 @@ public class QuickSelect {
 		//Write your code here
 		int pivot = arr[hi];
 		int pi = partition(arr, pivot, lo, hi);
-		quickSort(arr, )
+		if(k > pi ) {
+			quickSelect(arr, pi + 1, hi, k);
+		} else if(k < pi) {
+			quickSelect(arr, lo, pi - 1, k);
+		} else {
+			return pivot;
+		}
+		return null;
 	}
 	
 	public static int partition(int[] arr, int pivot, int lo, int hi) {
@@ -53,7 +60,7 @@ public class QuickSelect {
 		System.out.println("Enter kth Element to find: ");
 		int k = sc.nextInt();
 		
-		quickSelect(arr, 0, arr.length - 1, k);
+		quickSelect(arr, 0, arr.length - 1, k - 1); // (index - 1)
 		print(arr);
 		
 	}
