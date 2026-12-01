@@ -8,13 +8,12 @@ public class QuickSelect {
 		int pivot = arr[hi];
 		int pi = partition(arr, pivot, lo, hi);
 		if(k > pi ) {
-			quickSelect(arr, pi + 1, hi, k);
+			return quickSelect(arr, pi + 1, hi, k);
 		} else if(k < pi) {
-			quickSelect(arr, lo, pi - 1, k);
+			return quickSelect(arr, lo, pi - 1, k);
 		} else {
 			return pivot;
 		}
-		return null;
 	}
 	
 	public static int partition(int[] arr, int pivot, int lo, int hi) {
