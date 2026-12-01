@@ -3,9 +3,11 @@ package TimeAndSpace;
 import java.util.Scanner;
 
 public class QuickSelect {
-	public static void quickSelect(int[] arr, int lo, int hi) {
+	public static void quickSelect(int[] arr, int lo, int hi, int k) {
 		//Write your code here
-		
+		int pivot = arr[hi];
+		int pi = partition(arr, pivot, lo, hi);
+		quickSort(arr, )
 	}
 	
 	public static int partition(int[] arr, int pivot, int lo, int hi) {
@@ -48,7 +50,10 @@ public class QuickSelect {
 			arr[i] = sc.nextInt();
 		}
 		
-		quickSelect(arr, 0, arr.length - 1);
+		System.out.println("Enter kth Element to find: ");
+		int k = sc.nextInt();
+		
+		quickSelect(arr, 0, arr.length - 1, k);
 		print(arr);
 		
 	}
