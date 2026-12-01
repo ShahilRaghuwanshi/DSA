@@ -3,7 +3,7 @@ package TimeAndSpace;
 import java.util.Scanner;
 
 public class QuickSelect {
-	public static void quickSelect(int[] arr, int lo, int hi, int k) {
+	public static int quickSelect(int[] arr, int lo, int hi, int k) {
 		//Write your code here
 		int pivot = arr[hi];
 		int pi = partition(arr, pivot, lo, hi);
