@@ -1,0 +1,33 @@
+package TimeAndSpace;
+
+import java.util.Scanner;
+
+public class CountSort {
+	
+	public static void countSort(int[] arr, int min, int max) {
+		//Write your code here
+		
+	}
+
+	public static void print(int[] arr) {
+		for(int i = 0; i < arr.length; i++) {
+			System.out.println(arr[i]);
+		}
+	}
+	
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int[] arr = new int[n];
+		int max = Integer.MIN_VALUE;
+		int min = Integer.MAX_VALUE;
+		for(int i = 0; i < n; i++) {
+			arr[i] = sc.nextInt();
+			max = Math.max(max, arr[i]);
+			min = Math.min(min, arr[i]);
+		}
+		countSort(arr, min, max);
+		print(arr);
+	}
+	
+}
