@@ -33,6 +33,8 @@ public class Next_Greater_Element_On_The_Left {
 		st.push(arr[arr.length - 1]);
 		nge[arr.length - 1] = -1;
 		
+		
+		
 		return new int[2];
 	}
 }
