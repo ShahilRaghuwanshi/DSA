@@ -1,3 +1,4 @@
+//right to left
 package Stack_and_Queues;
 
 import java.util.*;
