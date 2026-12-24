@@ -1,3 +1,4 @@
+// right to left
 package Stack_and_Queues.Practice;
 
 import java.util.Scanner;
