@@ -1,3 +1,4 @@
+//	left to right
 package Stack_and_Queues.Practice;
 
 import java.util.Scanner;
@@ -19,7 +20,7 @@ public class Next_Smallest_Element_on_the_right_2 {
 		st.push(0);
 		
 		for(int i = 1; i < arr.length; i++) {
-			while(st.size() != 0 && arr[st.peek()] >= arr[i]) {
+			while(st.size() != 0 && arr[i] <= arr[st.peek()]) {
 				int pos = st.peek();
 				nse[pos] = arr[i];
 				st.pop();
